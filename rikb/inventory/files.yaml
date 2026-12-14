@@ -1,0 +1,19 @@
+revision: 382cc81471fab12a3631e05a155e81f62dd40097
+total: 43
+root_landmarks:
+  - README.md
+  - requirements.txt
+file_groups:
+  - extension: .tf
+    count: 16
+    kind: Terraform
+  - extension: .md
+    count: 11
+    kind: Markdown
+  - extension: .py
+    count: 8
+    kind: Python
+  - extension: .js
+    count: 1
+    kind: JavaScript
+reproduce: git ls-tree -r --name-only <revision>

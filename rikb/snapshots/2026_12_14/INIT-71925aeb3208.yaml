@@ -1,0 +1,7 @@
+execution_id: INIT-71925aeb3208
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:50:07+00:00"
+commit: 382cc81471fab12a3631e05a155e81f62dd40097
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/bedrock-serverless-security-workflow
+observations: KirkAlton-Class7/bedrock-serverless-security-workflow contains 43 tracked paths in the analyzed source tree. The largest recognized file groups are Terraform (16 .tf files), Markdown (11 .md files), Python (8 .py files), JavaScript (1 .js files).
